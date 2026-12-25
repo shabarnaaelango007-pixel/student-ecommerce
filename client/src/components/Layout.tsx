@@ -1,23 +1,28 @@
 import { Link, Outlet } from 'react-router-dom'
+import './Layout.css'
 
 function Layout() {
   return (
-    <>
-      <nav>
-        <Link to="/">Home</Link>
-        {' | '}
-        <Link to="/products/example">Product Details</Link>
-        {' | '}
-        <Link to="/cart">Cart</Link>
-        {' | '}
-        <Link to="/checkout">Checkout</Link>
-        {' | '}
-        <Link to="/order-confirmation">Order Confirmation</Link>
-      </nav>
-      <main>
+    <div className="store-shell">
+      <header className="store-header">
+        <Link className="store-logo" to="/">Student Store</Link>
+        <nav className="store-nav" aria-label="Main navigation">
+          <Link to="/">Home</Link>
+          <Link to="/cart" className="store-cart">
+            <span aria-hidden="true">Cart</span>
+            <span className="store-cart__badge" aria-label="0 items">0</span>
+          </Link>
+          <Link to="/checkout">Checkout</Link>
+        </nav>
+      </header>
+      <main className="store-main">
         <Outlet />
       </main>
-    </>
+      <footer className="store-footer">
+        <strong>Student Store</strong>
+        <span>Learning project - mock payments only</span>
+      </footer>
+    </div>
   )
 }
 
