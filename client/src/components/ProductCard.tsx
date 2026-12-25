@@ -10,6 +10,7 @@ function ProductCard({ product }: ProductCardProps) {
   return (
     <article className="product-card">
       <img src={product.imageUrl} alt="" className="product-card__image" />
+      <p className="product-card__category">{product.category}</p>
       <h2 className="product-card__name">
         <Link to={`/products/${product.id}`}>{product.name}</Link>
       </h2>

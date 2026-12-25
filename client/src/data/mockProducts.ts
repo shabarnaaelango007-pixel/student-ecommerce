@@ -7,7 +7,7 @@ export const mockProducts: Product[] = [
     price: 8.99,
     category: 'Stationery',
     description: 'A simple notebook for everyday class notes.',
-    imageUrl: '/product-placeholder.svg',
+    imageUrl: '/images/product-1.svg',
   },
   {
     id: '2',
@@ -15,7 +15,7 @@ export const mockProducts: Product[] = [
     price: 3.5,
     category: 'Stationery',
     description: 'A comfortable pen for writing and planning.',
-    imageUrl: '/product-placeholder.svg',
+    imageUrl: '/images/product-2.svg',
   },
   {
     id: '3',
@@ -23,7 +23,7 @@ export const mockProducts: Product[] = [
     price: 24.99,
     category: 'Accessories',
     description: 'A padded sleeve for carrying a laptop.',
-    imageUrl: '/product-placeholder.svg',
+    imageUrl: '/images/product-3.svg',
   },
   {
     id: '4',
@@ -31,7 +31,7 @@ export const mockProducts: Product[] = [
     price: 15,
     category: 'Accessories',
     description: 'A reusable bottle for school and daily travel.',
-    imageUrl: '/product-placeholder.svg',
+    imageUrl: '/images/product-4.svg',
   },
   {
     id: '5',
@@ -39,7 +39,7 @@ export const mockProducts: Product[] = [
     price: 29.95,
     category: 'Home',
     description: 'A small lamp for reading and desk work.',
-    imageUrl: '/product-placeholder.svg',
+    imageUrl: '/images/product-5.svg',
   },
   {
     id: '6',
@@ -47,7 +47,7 @@ export const mockProducts: Product[] = [
     price: 12.75,
     category: 'Home',
     description: 'A soft mat that protects and organizes a desk.',
-    imageUrl: '/product-placeholder.svg',
+    imageUrl: '/images/product-6.svg',
   },
   {
     id: '7',
@@ -55,7 +55,7 @@ export const mockProducts: Product[] = [
     price: 34.2,
     category: 'Bags',
     description: 'A simple bag for books and daily essentials.',
-    imageUrl: '/product-placeholder.svg',
+    imageUrl: '/images/product-7.svg',
   },
   {
     id: '8',
@@ -63,6 +63,6 @@ export const mockProducts: Product[] = [
     price: 9.4,
     category: 'Bags',
     description: 'A compact pouch for cables and small items.',
-    imageUrl: '/product-placeholder.svg',
+    imageUrl: '/images/product-8.svg',
   },
 ]
