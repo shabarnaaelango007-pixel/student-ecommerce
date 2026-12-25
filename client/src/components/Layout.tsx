@@ -1,7 +1,10 @@
 import { Link, Outlet } from 'react-router-dom'
+import { useCart } from '../hooks/useCart'
 import './Layout.css'
 
 function Layout() {
+  const { itemCount } = useCart()
+
   return (
     <div className="store-shell">
       <header className="store-header">
@@ -10,7 +13,9 @@ function Layout() {
           <Link to="/">Home</Link>
           <Link to="/cart" className="store-cart">
             <span aria-hidden="true">Cart</span>
-            <span className="store-cart__badge" aria-label="0 items">0</span>
+            <span className="store-cart__badge" aria-label={`${itemCount} items`}>
+              {itemCount}
+            </span>
           </Link>
           <Link to="/checkout">Checkout</Link>
         </nav>

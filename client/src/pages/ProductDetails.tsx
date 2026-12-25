@@ -1,9 +1,11 @@
 import { Link, useParams } from 'react-router-dom'
 import { mockProducts } from '../data/mockProducts'
+import { useCart } from '../hooks/useCart'
 import './ProductDetails.css'
 
 function ProductDetails() {
   const { id } = useParams()
+  const { addToCart } = useCart()
   const product = mockProducts.find((item) => item.id === id)
 
   if (!product) {
@@ -31,7 +33,9 @@ function ProductDetails() {
           <p className="product-details__category">{product.category}</p>
           <p className="product-details__price">${product.price.toFixed(2)}</p>
           <p>{product.description}</p>
-          <button type="button">Add to Cart</button>
+          <button type="button" onClick={() => addToCart(product)}>
+            Add to Cart
+          </button>
         </div>
       </div>
     </section>

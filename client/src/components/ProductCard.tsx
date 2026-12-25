@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import type { Product } from '../types/product'
+import { useCart } from '../hooks/useCart'
 import './ProductCard.css'
 
 interface ProductCardProps {
@@ -7,6 +8,8 @@ interface ProductCardProps {
 }
 
 function ProductCard({ product }: ProductCardProps) {
+  const { addToCart } = useCart()
+
   return (
     <article className="product-card">
       <img src={product.imageUrl} alt="" className="product-card__image" />
@@ -15,7 +18,9 @@ function ProductCard({ product }: ProductCardProps) {
         <Link to={`/products/${product.id}`}>{product.name}</Link>
       </h2>
       <p className="product-card__price">${product.price.toFixed(2)}</p>
-      <button type="button">Add to Cart</button>
+      <button type="button" onClick={() => addToCart(product)}>
+        Add to Cart
+      </button>
     </article>
   )
 }

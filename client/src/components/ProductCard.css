@@ -60,5 +60,5 @@
   background: var(--color-primary);
   color: white;
   font-weight: 700;
-  cursor: default;
+  cursor: pointer;
 }
