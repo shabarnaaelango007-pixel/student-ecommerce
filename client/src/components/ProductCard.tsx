@@ -1,0 +1,22 @@
+import { Link } from 'react-router-dom'
+import type { Product } from '../types/product'
+import './ProductCard.css'
+
+interface ProductCardProps {
+  product: Product
+}
+
+function ProductCard({ product }: ProductCardProps) {
+  return (
+    <article className="product-card">
+      <img src={product.imageUrl} alt="" className="product-card__image" />
+      <h2 className="product-card__name">
+        <Link to={`/products/${product.id}`}>{product.name}</Link>
+      </h2>
+      <p className="product-card__price">${product.price.toFixed(2)}</p>
+      <button type="button">Add to Cart</button>
+    </article>
+  )
+}
+
+export default ProductCard
