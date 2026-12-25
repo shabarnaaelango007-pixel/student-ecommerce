@@ -1,0 +1,68 @@
+import type { Product } from '../types/product'
+
+export const mockProducts: Product[] = [
+  {
+    id: '1',
+    name: 'Everyday Study Notebook',
+    price: 8.99,
+    category: 'Stationery',
+    description: 'A simple notebook for everyday class notes.',
+    imageUrl: '/product-placeholder.svg',
+  },
+  {
+    id: '2',
+    name: 'Classic Desk Pen',
+    price: 3.5,
+    category: 'Stationery',
+    description: 'A comfortable pen for writing and planning.',
+    imageUrl: '/product-placeholder.svg',
+  },
+  {
+    id: '3',
+    name: 'Lightweight Laptop Sleeve',
+    price: 24.99,
+    category: 'Accessories',
+    description: 'A padded sleeve for carrying a laptop.',
+    imageUrl: '/product-placeholder.svg',
+  },
+  {
+    id: '4',
+    name: 'Reusable Water Bottle',
+    price: 15,
+    category: 'Accessories',
+    description: 'A reusable bottle for school and daily travel.',
+    imageUrl: '/product-placeholder.svg',
+  },
+  {
+    id: '5',
+    name: 'Compact Desk Lamp',
+    price: 29.95,
+    category: 'Home',
+    description: 'A small lamp for reading and desk work.',
+    imageUrl: '/product-placeholder.svg',
+  },
+  {
+    id: '6',
+    name: 'Cotton Desk Mat',
+    price: 12.75,
+    category: 'Home',
+    description: 'A soft mat that protects and organizes a desk.',
+    imageUrl: '/product-placeholder.svg',
+  },
+  {
+    id: '7',
+    name: 'Canvas Day Bag',
+    price: 34.2,
+    category: 'Bags',
+    description: 'A simple bag for books and daily essentials.',
+    imageUrl: '/product-placeholder.svg',
+  },
+  {
+    id: '8',
+    name: 'Mini Storage Pouch',
+    price: 9.4,
+    category: 'Bags',
+    description: 'A compact pouch for cables and small items.',
+    imageUrl: '/product-placeholder.svg',
+  },
+]
